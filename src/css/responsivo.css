@@ -1,0 +1,44 @@
+@media (max-width: 1378px) {
+    body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        margin: 50px auto;
+        width: 724px;
+    }
+
+    header {
+        margin-bottom: 50px;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+        flex: 1;
+    }
+
+    .cta {
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .social {
+        justify-content: center;
+        margin: 50px auto;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        width: 95%;
+    }
+
+    .logo {
+        max-width: 40%;
+    }
+
+    .container img {
+        max-width: 100%;
+    }
+}
